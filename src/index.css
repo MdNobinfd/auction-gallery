@@ -1,1 +1,9 @@
+/* this is google fonts cdn */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&family=Sora:wght@100..800&display=swap');
+/* this is tailwind css config */
 @import "tailwindcss";
+/* font family config */
+@theme{
+    --font-sora:Sora, sans-serif;
+    --font-poppins:Poppins, sans-serif;
+}
