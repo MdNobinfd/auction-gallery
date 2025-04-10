@@ -1,183 +1,66 @@
 [
     {
       "id": 1,
-      "title": "Vintage Camera",
+      "title": "Vintage Leica M3 Camera",
       "description": "An old but functional camera, perfect for collectors.",
-      "currentBidPrice": 1500,
-      "timeLeft": "2h 30m",
+      "currentBidPrice": 2850,
+      "timeLeft": "2 Days left",
       "bidsCount": 12,
-      "image": "https://example.com/images/camera.jpg"
+      "image": "https://i.ibb.co.com/chKnqh2N/Bid1-min.png"
     },
     {
       "id": 2,
-      "title": "Antique Vase",
+      "title": "1965 Gibson SG Standard Electric Guitar",
       "description": "Antique porcelain flower vase, 18th-century design.",
       "currentBidPrice": 3200,
-      "timeLeft": "1d 4h",
-      "bidsCount": 7,
-      "image": "https://example.com/images/vase.jpg"
+      "timeLeft": "3 Days left",
+      "bidsCount": 10,
+      "image": "https://i.ibb.co.com/F475mhW5/Bid2-min.png"
     },
     {
       "id": 3,
-      "title": "Old Coin Collection",
+      "title": "Original Apple Macintosh 128K (1984)",
       "description": "A collection of old coins from different countries.",
       "currentBidPrice": 850,
-      "timeLeft": "3h 15m",
-      "bidsCount": 20,
-      "image": "https://example.com/images/coins.jpg"
+      "timeLeft": "1 Days left",
+      "bidsCount": 15,
+      "image": "https://i.ibb.co.com/zH2vs8N6/Bid3-min.png"
     },
     {
       "id": 4,
-      "title": "Painting by Local Artist",
+      "title": "Rolex Submariner 16610",
       "description": "A beautiful painting by a local artist.",
       "currentBidPrice": 2700,
-      "timeLeft": "6h 10m",
-      "bidsCount": 9,
-      "image": "https://example.com/images/painting.jpg"
+      "timeLeft": "12 hours left",
+      "bidsCount": 17,
+      "image": "https://i.ibb.co.com/nMYsc1gv/Bid4-min.png"
     },
     {
       "id": 5,
-      "title": "Handmade Wooden Chair",
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
       "description": "A handcrafted wooden chair with excellent build.",
       "currentBidPrice": 1900,
-      "timeLeft": "12h",
-      "bidsCount": 4,
-      "image": "https://example.com/images/chair.jpg"
+      "timeLeft": "2 Days left",
+      "bidsCount": 22,
+      "image": "https://i.ibb.co.com/7tSbCKcT/Bid5-min.png"
     },
     {
       "id": 6,
-      "title": "Smartwatch Series 5",
+      "title": "Mid-Century Modern Eames Lounge Chair",
       "description": "Smartwatch Series 5, slightly used and in good condition.",
       "currentBidPrice": 4500,
-      "timeLeft": "5h 45m",
+      "timeLeft": "4 hours left",
       "bidsCount": 15,
-      "image": "https://example.com/images/smartwatch.jpg"
+      "image": "https://i.ibb.co.com/mrF43syB/Bid6-min.png"
     },
     {
       "id": 7,
-      "title": "Bluetooth Speaker",
+      "title": "Banksy Original Screen Print",
       "description": "High-quality Bluetooth speaker, brand new.",
       "currentBidPrice": 2200,
-      "timeLeft": "7h 20m",
-      "bidsCount": 11,
-      "image": "https://example.com/images/speaker.jpg"
-    },
-    {
-      "id": 8,
-      "title": "Laptop Bag",
-      "description": "Stylish and durable laptop bag.",
-      "currentBidPrice": 1100,
-      "timeLeft": "9h 5m",
-      "bidsCount": 3,
-      "image": "https://example.com/images/laptop-bag.jpg"
-    },
-    {
-      "id": 9,
-      "title": "Gaming Mouse",
-      "description": "Ergonomic gaming mouse with customizable buttons.",
-      "currentBidPrice": 1300,
-      "timeLeft": "4h 50m",
+      "timeLeft": "4 Days left",
       "bidsCount": 8,
-      "image": "https://example.com/images/gaming-mouse.jpg"
-    },
-    {
-      "id": 10,
-      "title": "Wireless Headphones",
-      "description": "Noise-canceling wireless headphones with great sound quality.",
-      "currentBidPrice": 3000,
-      "timeLeft": "10h",
-      "bidsCount": 10,
-      "image": "https://example.com/images/headphones.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Desk Lamp",
-      "description": "LED desk lamp with adjustable brightness.",
-      "currentBidPrice": 950,
-      "timeLeft": "2h 15m",
-      "bidsCount": 5,
-      "image": "https://example.com/images/lamp.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Kitchen Knife Set",
-      "description": "Stainless steel kitchen knife set, perfect for chefs.",
-      "currentBidPrice": 1700,
-      "timeLeft": "6h",
-      "bidsCount": 6,
-      "image": "https://example.com/images/knife-set.jpg"
-    },
-    {
-      "id": 13,
-      "title": "Sunglasses",
-      "description": "Stylish sunglasses with UV protection.",
-      "currentBidPrice": 800,
-      "timeLeft": "3h 30m",
-      "bidsCount": 2,
-      "image": "https://example.com/images/sunglasses.jpg"
-    },
-    {
-      "id": 14,
-      "title": "Travel Backpack",
-      "description": "Spacious and waterproof travel backpack.",
-      "currentBidPrice": 2100,
-      "timeLeft": "1d 2h",
-      "bidsCount": 13,
-      "image": "https://example.com/images/backpack.jpg"
-    },
-    {
-      "id": 15,
-      "title": "Digital Alarm Clock",
-      "description": "Modern digital alarm clock with LED display.",
-      "currentBidPrice": 600,
-      "timeLeft": "5h 40m",
-      "bidsCount": 3,
-      "image": "https://example.com/images/alarm-clock.jpg"
-    },
-    {
-      "id": 16,
-      "title": "Electric Kettle",
-      "description": "Fast boiling electric kettle with auto shut-off.",
-      "currentBidPrice": 1250,
-      "timeLeft": "11h 15m",
-      "bidsCount": 9,
-      "image": "https://example.com/images/kettle.jpg"
-    },
-    {
-      "id": 17,
-      "title": "Fitness Tracker",
-      "description": "Fitness tracker with heart rate and step counter.",
-      "currentBidPrice": 2600,
-      "timeLeft": "8h 25m",
-      "bidsCount": 6,
-      "image": "https://example.com/images/fitness-tracker.jpg"
-    },
-    {
-      "id": 18,
-      "title": "Wireless Keyboard",
-      "description": "Slim and silent wireless keyboard, battery-powered.",
-      "currentBidPrice": 1400,
-      "timeLeft": "6h 35m",
-      "bidsCount": 5,
-      "image": "https://example.com/images/keyboard.jpg"
-    },
-    {
-      "id": 19,
-      "title": "Portable Fan",
-      "description": "Rechargeable portable fan with three-speed settings.",
-      "currentBidPrice": 700,
-      "timeLeft": "3h 45m",
-      "bidsCount": 7,
-      "image": "https://example.com/images/fan.jpg"
-    },
-    {
-      "id": 20,
-      "title": "Board Game Set",
-      "description": "Fun board game set for family and friends.",
-      "currentBidPrice": 1800,
-      "timeLeft": "1d 6h",
-      "bidsCount": 10,
-      "image": "https://example.com/images/board-game.jpg"
+      "image": "https://i.ibb.co.com/Txx30Ms9/Bid7-min.png"
     }
   ]
   
