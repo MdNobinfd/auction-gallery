@@ -10,12 +10,12 @@ const AuctionsItem = ({data,handleAddData,isFavorite}) => {
         <img className='w-full h-[96px]' src={data.image} alt="" />
       </div>
       <div className="w-3/4">
-        <h4 className='font-sora font-normal text-lg'>{data.title} </h4>
+        <h4 className='font-sora font-normal text-lg text-[#0E2954]'>{data.title} </h4>
       </div>
     </div>
     <div className="flex items-center justify-between">
-      <h4 className='font-sora font-normal text-lg'>${data.currentBidPrice}</h4>
-      <h4 className='font-sora font-normal text-lg'>{data.timeLeft}</h4>
+      <h4 className='font-sora font-normal text-lg text-[#0E2954]'>${data.currentBidPrice}</h4>
+      <h4 className='font-sora font-normal text-lg text-[#0E2954]'>{data.timeLeft}</h4>
       <button onClick={()=>handleAddData(data)}  disabled={isFavorite}>
         {isFavorite ? <FaHeart className='font-extrabold text-red-600 text-3xl cursor-not-allowed' /> :<FaRegHeart className='font-extrabold text-3xl cursor-pointer' /> }
       </button>

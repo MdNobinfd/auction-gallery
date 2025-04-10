@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import AuctionsItem from "./AuctionsItem";
 import AuctionsDataAdd from "./AuctionsDataAdd";
 import { FaRegHeart } from "react-icons/fa";
+import { ToastContainer, toast } from 'react-toastify';
 
 const ActiveAuctions = () => {
   const [data, setData] = useState([]);
@@ -15,10 +16,12 @@ const ActiveAuctions = () => {
 
   const handleAddData = (passData) => {
     setSingleData([...SingleData, passData]);
+    toast("Item Added to your Favorite Lists")
   };
   const handleDeleteData = (id) => {
     const deleteData = SingleData.filter((remove) => remove.id !== id);
     setSingleData(deleteData);
+    toast.warn("Item Removed From Favorite")
   };
   return (
     <section className="bg-[#ebf0f5] py-[132px]">
@@ -78,12 +81,13 @@ const ActiveAuctions = () => {
               )}
               <div className="flex items-center justify-between border-t-1   border-t-[#DCE5F3] p-8">
                 <h3 className="font-sora font-normal text-[26px] ">Total bids Amount</h3>
-                <h3 className="font-sora font-medium text-[26px] ">${totalPrice}</h3>
+                <h3 className="font-sora font-medium text-[26px] ">${totalPrice.toFixed(2)}</h3>
               </div>
             </div>
           </div>
         </div>
       </div>
+      <ToastContainer />
     </section>
   );
 };
