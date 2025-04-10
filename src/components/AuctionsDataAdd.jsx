@@ -4,7 +4,7 @@ import { ImCross } from "react-icons/im";
 
 const AuctionsDataAdd = ({ data,handleDeleteData }) => {
   return (
-    <div className="flex p-6">
+    <div className="flex p-6 border-b-1   border-b-[#DCE5F3]">
       <div className="w-[20%]">
       <img className="w-[96px] h-[96px]" src={data.image} alt="data image" />
       </div>
